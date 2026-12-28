@@ -1,8 +1,8 @@
 {
-  "display_name": "Gemini 4 模型全系列补丁",
+  "display_name": "Gemini 4 模型全系列补丁(含Helium)",
   "loading_order": 100,
   "js": "index.js",
   "author": "dsh-agent",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "homePage": ""
 }
